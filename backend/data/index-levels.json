@@ -2,52 +2,52 @@
   {
     "symbol": "NIFTY",
     "label": "NIFTY SPOT",
-    "cmp": 24938.9,
-    "bullishAbove": 24892,
+    "cmp": 25153.65,
+    "bullishAbove": 25221,
     "bullishTargets": [
-      24889,
-      24963
+      25292,
+      25367
     ],
-    "bearishBelow": 24809,
+    "bearishBelow": 25191,
     "bearishTargets": [
-      24740,
-      24666
+      25140,
+      25065
     ],
-    "date": "2026-11-06",
+    "date": "2026-12-30",
     "note": "Trade with strict SL. Don't overtrade. Wait for confirmation before entry."
   },
   {
     "symbol": "BANKNIFTY",
     "label": "BANK NIFTY SPOT",
-    "cmp": 58946,
-    "bullishAbove": 58799,
+    "cmp": 62548.1,
+    "bullishAbove": 62747,
     "bullishTargets": [
-      58846,
-      59138
+      63050,
+      63364
     ],
-    "bearishBelow": 58543,
+    "bearishBelow": 62656,
     "bearishTargets": [
-      58260,
-      57967
+      62423,
+      62109
     ],
-    "date": "2026-11-06",
+    "date": "2026-12-30",
     "note": "Always book partial profits at T1. Let the rest ride with trailing SL."
   },
   {
     "symbol": "SENSEX",
     "label": "SENSEX SPOT",
-    "cmp": 80751.89,
-    "bullishAbove": 80562,
+    "cmp": 81938.93,
+    "bullishAbove": 82098,
     "bullishTargets": [
-      80452,
-      80692
+      82335,
+      82581
     ],
-    "bearishBelow": 80206,
+    "bearishBelow": 82084,
     "bearishTargets": [
-      79971,
-      79730
+      81843,
+      81596
     ],
-    "date": "2026-11-06",
+    "date": "2026-12-30",
     "note": "Never average a losing trade. Exit and re-enter at better levels."
   }
 ]
