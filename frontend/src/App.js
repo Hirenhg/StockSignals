@@ -50,7 +50,7 @@ function AppRoutes() {
       {({ assetTab, setAssetTab }) => (
         <Routes>
           <Route path="/login" element={<S login><Login /></S>} />
-          <Route index element={<Protected><S><Levels /></S></Protected>} />
+          <Route index element={<Protected><S><IndexLevels /></S></Protected>} />
           <Route path="/signals" element={<Protected><S><Dashboard assetTab={assetTab} setAssetTab={setAssetTab} /></S></Protected>} />
           <Route path="/market-depth" element={<Protected><S><MarketDepth /></S></Protected>} />
           <Route path="/options" element={<Protected><S><Options /></S></Protected>} />
