@@ -18,7 +18,6 @@ const Portfolio = lazy(() => import('./pages/Portfolio/Portfolio'));
 const ChartPage = lazy(() => import('./pages/Chart/ChartPage'));
 const Tracker = lazy(() => import('./pages/Tracker/Tracker'));
 const MarketDepth = lazy(() => import('./pages/MarketDepth/MarketDepth'));
-const Levels = lazy(() => import('./pages/Levels/Levels'));
 const Results = lazy(() => import('./pages/Results/Results'));
 const HistoryTracker = lazy(() => import('./pages/HistoryTracker/HistoryTracker'));
 const IndexLevels = lazy(() => import('./pages/IndexLevels/IndexLevels'));
