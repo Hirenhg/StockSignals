@@ -91,9 +91,9 @@ function AllStocks({ darkMode }) {
   const saveHolding = (symbol) => {
     const e = editing[symbol]
     if (!e) return
-    const buy = parseFloat(e.buy), qty = parseInt(e.qty)
+    const buy = parseFloat(e.buy)
     const next = { ...holdings }
-    if (!buy || !qty) { delete next[symbol] } else { next[symbol] = { buy, qty } }
+    if (!buy) { delete next[symbol] } else { next[symbol] = { buy, qty: 1 } }
     setHoldings(next)
     API.put('/api/allstocks/holdings', next).catch(() => {})
     setEditing(prev => { const n = { ...prev }; delete n[symbol]; return n })
@@ -101,7 +101,7 @@ function AllStocks({ darkMode }) {
 
   const startEdit = (symbol) => {
     const h = holdings[symbol] || {}
-    setEditing(prev => ({ ...prev, [symbol]: { buy: h.buy || '', qty: h.qty || 1 } }))
+    setEditing(prev => ({ ...prev, [symbol]: { buy: h.buy || '' } }))
   }
 
   const handleSort = (key) => {
@@ -244,13 +244,10 @@ function AllStocks({ darkMode }) {
                         <>
                           <td className="text-end">
                             <input style={inputStyle} type="number" placeholder="Buy" value={e.buy}
-                              onChange={ev => setEditing(prev => ({ ...prev, [row.symbol]: { ...prev[row.symbol], buy: ev.target.value } }))} />
-                          </td>
-                          <td className="text-end">
-                            <input style={inputStyle} type="number" placeholder="Qty" value={e.qty}
-                              onChange={ev => setEditing(prev => ({ ...prev, [row.symbol]: { ...prev[row.symbol], qty: ev.target.value } }))}
+                              onChange={ev => setEditing(prev => ({ ...prev, [row.symbol]: { ...prev[row.symbol], buy: ev.target.value } }))}
                               onKeyDown={ev => ev.key === 'Enter' && saveHolding(row.symbol)} />
                           </td>
+                          <td className="text-end">1</td>
                           <td colSpan={3} className="text-end">
                             <button className="btn btn-success me-1" style={{ padding: '2px 8px' }} onClick={() => saveHolding(row.symbol)}>Save</button>
                             <button className="btn btn-outline-secondary" style={{ padding: '2px 8px' }} onClick={() => setEditing(prev => { const n={...prev}; delete n[row.symbol]; return n })}>✕</button>
@@ -303,8 +300,6 @@ function AllStocks({ darkMode }) {
                       <div className="d-flex gap-2 align-items-center mt-1">
                         <input style={{ ...inputStyle, width: 80 }} type="number" placeholder="Buy ₹" value={e.buy}
                           onChange={ev => setEditing(prev => ({ ...prev, [row.symbol]: { ...prev[row.symbol], buy: ev.target.value } }))} />
-                        <input style={{ ...inputStyle, width: 70 }} type="number" placeholder="Qty" value={e.qty}
-                          onChange={ev => setEditing(prev => ({ ...prev, [row.symbol]: { ...prev[row.symbol], qty: ev.target.value } }))} />
                         <button className="btn btn-success" onClick={() => saveHolding(row.symbol)}>Save</button>
                         <button className="btn btn-outline-secondary" onClick={() => setEditing(prev => { const n={...prev}; delete n[row.symbol]; return n })}>✕</button>
                       </div>
