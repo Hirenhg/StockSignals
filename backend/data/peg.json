@@ -1,157 +1,164 @@
 [
   {
     "name": "AAVAS",
-    "category": "PEG",
+    "category": "Portfolio",
     "epsGrowth": 21.81,
     "manualDivYield": 0,
-    "manualPE": 14.4
-  },
-  {
-    "name": "APTUS",
-    "category": "Watchlist",
-    "epsGrowth": 21.87,
-    "manualDivYield": 1.73,
-    "manualPE": 14.65
-  },
-  {
-    "name": "ASHOKA",
-    "category": "Watchlist",
-    "epsGrowth": 49.79,
-    "manualDivYield": 0,
-    "manualPE": 3.6
+    "manualPE": 12.4
   },
   {
     "name": "AXISBANK",
-    "category": "Watchlist",
+    "category": "Portfolio",
     "epsGrowth": 20.53,
     "manualPE": 14.5,
     "manualDivYield": 0.08
   },
   {
     "name": "BSOFT",
-    "category": "Watchlist",
+    "category": "Portfolio",
     "epsGrowth": 20.63,
-    "manualPE": 19.9,
+    "manualPE": 11.3,
     "manualDivYield": 1.87
   },
   {
-    "name": "CAPACITE",
-    "category": "Watchlist",
-    "epsGrowth": 29.39,
-    "manualDivYield": 0,
-    "manualPE": 9.51
-  },
-  {
-    "name": "CEIGALL",
-    "category": "Watchlist",
-    "epsGrowth": 30.89,
-    "manualDivYield": 0,
-    "manualPE": 22.74
-  },
-  {
-    "name": "CGCL",
-    "category": "Watchlist",
-    "epsGrowth": 35.29,
-    "manualDivYield": 0.11,
-    "manualPE": 18.9
-  },
-  {
-    "name": "FIVESTAR",
-    "category": "Watchlist",
-    "epsGrowth": 13.86,
-    "manualDivYield": 0.42,
-    "manualPE": 12.88
-  },
-  {
     "name": "GAIL",
-    "category": "Watchlist",
+    "category": "Portfolio",
     "epsGrowth": 20.32,
     "manualDivYield": 4.59,
-    "manualPE": 12.49
+    "manualPE": 9.4
   },
   {
     "name": "GICRE",
-    "category": "Watchlist",
+    "category": "Portfolio",
     "epsGrowth": 17.08,
     "manualDivYield": 2.54,
-    "manualPE": 7.17
+    "manualPE": 6.2
   },
   {
-    "name": "HAPPSTMNDS",
-    "category": "Watchlist",
-    "epsGrowth": 32.79,
-    "manualDivYield": 1.61,
-    "manualPE": 27.43
+    "name": "MUTHOOTMF",
+    "category": "Portfolio",
+    "manualDivYield": 0,
+    "manualPE": 7.2,
+    "epsGrowth": 113.24
   },
   {
     "name": "INOXWIND",
-    "category": "Watchlist",
-    "epsGrowth": 56.72,
+    "category": "Portfolio",
+    "epsGrowth": 59.5,
     "manualDivYield": 0,
-    "manualPE": 34.76
+    "manualPE": 25.4
   },
   {
     "name": "JKPAPER",
-    "category": "Watchlist",
+    "category": "Portfolio",
     "epsGrowth": 114.19,
     "manualDivYield": 1.39,
-    "manualPE": 24.37
-  },
-  {
-    "name": "KNRCON",
-    "category": "Watchlist",
-    "epsGrowth": 81.55,
-    "manualPE": 5.76,
-    "manualDivYield": 0.22
+    "manualPE": 18.4
   },
   {
     "name": "MOTHERSON",
-    "category": "Watchlist",
+    "category": "Portfolio",
     "epsGrowth": 28.08,
     "manualDivYield": 0.47,
-    "manualPE": 36.29
+    "manualPE": 36.1
   },
   {
-    "name": "NORTHARC",
-    "category": "Watchlist",
+    "name": "EMMVEE",
+    "category": "Portfolio",
+    "epsGrowth": 24.14,
+    "manualDivYield": 0.43,
+    "manualPE": 11.1
+  },
+  {
+    "name": "BALUFORGE",
+    "category": "Portfolio",
+    "epsGrowth": 69,
+    "manualDivYield": 0.03,
+    "manualPE": 19.4
+  },
+  {
+    "name": "CUB",
+    "category": "Portfolio",
+    "epsGrowth": 12.5,
+    "manualDivYield": 1.01,
+    "manualPE": 12.6
+  },
+  {
+    "name": "CARLINDIA",
+    "category": "Portfolio",
+    "epsGrowth": 10,
     "manualDivYield": 0,
-    "manualPE": 10.7,
-    "epsGrowth": 35.64
+    "manualPE": 51.3
   },
   {
-    "name": "UDS",
-    "category": "Watchlist",
+    "name": "TRANSRAILL",
+    "category": "Portfolio",
+    "epsGrowth": 42,
+    "manualDivYield": 0.79,
+    "manualPE": 11.3
+  },
+  {
+    "name": "VMM",
+    "category": "Portfolio",
+    "epsGrowth": 29,
     "manualDivYield": 0,
-    "manualPE": 8.84,
-    "epsGrowth": 21.41
+    "manualPE": 44.4
   },
   {
-    "name": "PNCINFRA",
-    "category": "Watchlist",
-    "epsGrowth": 37.23,
-    "manualDivYield": 0.28,
-    "manualPE": 13.33
+    "name": "LT",
+    "category": "Portfolio",
+    "epsGrowth": 21,
+    "manualDivYield": 0.85,
+    "manualPE": 30.5
   },
   {
-    "name": "SURYODAY",
-    "category": "Watchlist",
-    "manualDivYield": 0,
-    "epsGrowth": 73.65,
-    "manualPE": 23.73
+    "name": "NTPC",
+    "category": "Portfolio",
+    "epsGrowth": 5.33,
+    "manualDivYield": 2.09,
+    "manualPE": 10.3
   },
   {
-    "name": "VIKRAMSOLR",
-    "category": "PEG",
-    "epsGrowth": 23.39,
-    "manualPE": 14.2,
-    "manualDivYield": 0
+    "name": "POWERGRID",
+    "category": "Portfolio",
+    "epsGrowth": 8.66,
+    "manualDivYield": 2.83,
+    "manualPE": 15.2
   },
   {
-    "name": "NIITLTD",
-    "category": "Watchlist",
-    "manualPE": 25.5,
-    "manualDivYield": 1.84,
-    "epsGrowth": 128.57
+    "name": "COALINDIA",
+    "category": "Portfolio",
+    "epsGrowth": 3.06,
+    "manualDivYield": 0.5,
+    "manualPE": 7
+  },
+  {
+    "name": "ULTRACEMCO",
+    "category": "Portfolio",
+    "epsGrowth": 36.65,
+    "manualDivYield": 0.67,
+    "manualPE": 38.6
+  },
+  {
+    "name": "DRREDDY",
+    "category": "Portfolio",
+    "epsGrowth": 20,
+    "manualDivYield": 0.6,
+    "manualPE": 39.8
+  },
+  {
+    "name": "HINDUNILVR",
+    "category": "Portfolio",
+    "epsGrowth": 9.92,
+    "manualDivYield": 1.91,
+    "manualPE": 44.5
+  },
+  {
+    "name": "ITC",
+    "category": "Portfolio",
+    "epsGrowth": 1.4,
+    "manualDivYield": 4.56,
+    "manualPE": 19.6
   },
   {
     "name": "ADANIPOWER",
@@ -166,13 +173,6 @@
     "manualDivYield": 0,
     "manualPE": 85.3,
     "epsGrowth": 88.73
-  },
-  {
-    "name": "ADANIENT",
-    "category": "Watchlist",
-    "epsGrowth": 62.32,
-    "manualDivYield": 0.07,
-    "manualPE": 98.7
   },
   {
     "name": "ADANIPORTS",
@@ -231,13 +231,6 @@
     "manualPE": 319
   },
   {
-    "name": "TMPV",
-    "category": "Watchlist",
-    "manualDivYield": 2.03,
-    "manualPE": 18.2,
-    "epsGrowth": 340.06
-  },
-  {
     "name": "TATASTEEL",
     "category": "Tata",
     "epsGrowth": 25.63,
@@ -260,10 +253,10 @@
   },
   {
     "name": "TATACOMM",
-    "category": "Watchlist",
+    "category": "Portfolio",
     "manualDivYield": 1.72,
     "epsGrowth": 50.08,
-    "manualPE": 41
+    "manualPE": 38.8
   },
   {
     "name": "TATAINVEST",
@@ -358,15 +351,15 @@
   },
   {
     "name": "THOMASCOOK",
-    "category": "Watchlist",
-    "manualPE": 17.4,
+    "category": "Portfolio",
+    "manualPE": 25.2,
     "manualDivYield": 0.48,
-    "epsGrowth": 31
+    "epsGrowth": 120
   },
   {
     "name": "VEDL",
-    "category": "Watchlist",
-    "manualPE": 12.3,
+    "category": "Portfolio",
+    "manualPE": 6.6,
     "manualDivYield": 16,
     "epsGrowth": 41.33
   },
@@ -399,20 +392,6 @@
     "epsGrowth": 14.11
   },
   {
-    "name": "HINDUNILVR",
-    "category": "Nifty50",
-    "manualPE": 48.4,
-    "manualDivYield": 1.91,
-    "epsGrowth": 9.92
-  },
-  {
-    "name": "ITC",
-    "category": "Nifty50",
-    "manualDivYield": 4.56,
-    "manualPE": 19.1,
-    "epsGrowth": 1.4
-  },
-  {
     "name": "SBIN",
     "category": "Nifty50",
     "manualPE": 12.2,
@@ -432,13 +411,6 @@
     "manualPE": 20.3,
     "manualDivYield": 0.13,
     "epsGrowth": 22.01
-  },
-  {
-    "name": "LT",
-    "category": "Nifty50",
-    "manualPE": 32.4,
-    "manualDivYield": 0.85,
-    "epsGrowth": 21
   },
   {
     "name": "WIPRO",
@@ -497,20 +469,6 @@
     "epsGrowth": 18.42
   },
   {
-    "name": "POWERGRID",
-    "category": "Nifty50",
-    "manualPE": 19.1,
-    "manualDivYield": 2.83,
-    "epsGrowth": 8.66
-  },
-  {
-    "name": "ULTRACEMCO",
-    "category": "Nifty50",
-    "manualPE": 41.3,
-    "manualDivYield": 0.67,
-    "epsGrowth": 36.65
-  },
-  {
     "name": "ONGC",
     "category": "Nifty50",
     "epsGrowth": 9.92,
@@ -523,13 +481,6 @@
     "manualPE": 39.6,
     "manualDivYield": 0.22,
     "epsGrowth": 60.32
-  },
-  {
-    "name": "NTPC",
-    "category": "Nifty50",
-    "manualPE": 16,
-    "manualDivYield": 2.09,
-    "epsGrowth": 5.33
   },
   {
     "name": "INDUSINDBK",
@@ -546,13 +497,6 @@
     "epsGrowth": 12.13
   },
   {
-    "name": "COALINDIA",
-    "category": "Nifty50",
-    "manualPE": 9.54,
-    "manualDivYield": 0.5,
-    "epsGrowth": 3.06
-  },
-  {
     "name": "BAJAJFINSV",
     "category": "Nifty50",
     "manualPE": 28.2,
@@ -565,13 +509,6 @@
     "manualPE": 13.5,
     "manualDivYield": 0.48,
     "epsGrowth": 5.9
-  },
-  {
-    "name": "DRREDDY",
-    "category": "Nifty50",
-    "epsGrowth": 20,
-    "manualPE": 19.8,
-    "manualDivYield": 0.6
   },
   {
     "name": "GRASIM",
@@ -614,13 +551,6 @@
     "manualPE": 28.5,
     "manualDivYield": 0.93,
     "epsGrowth": 46.11
-  },
-  {
-    "name": "SBILIFE",
-    "category": "Nifty50",
-    "manualPE": 73.9,
-    "manualDivYield": 0.15,
-    "epsGrowth": 17.3
   },
   {
     "name": "EICHERMOT",
@@ -854,25 +784,10 @@
     "epsGrowth": 20
   },
   {
-    "name": "ZOMATO",
-    "category": "NiftyNext50",
-    "manualPE": 285.4,
-    "manualDivYield": 0,
-    "epsGrowth": 80
-  },
-  {
     "name": "ZYDUSLIFE",
     "category": "NiftyNext50",
     "manualPE": 24.6,
     "manualDivYield": 0.55,
     "epsGrowth": 18
-  },
-  {
-    "name": "MUTHOOTMF",
-    "category": "PEG",
-    "manualDivYield": 0,
-    "manualPE": 25,
-    "epsGrowth": 113.24
   }
- 
 ]
