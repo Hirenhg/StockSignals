@@ -921,6 +921,7 @@ app.delete("/api/:type/:symbol", (req, res) => {
   
   data.splice(index, 1);
   fs.writeFileSync(filePath, JSON.stringify(data, null, 2));
+  signalCache.delete(type);
   res.json({ message: `${type.slice(0, -1)} deleted successfully` });
 });
 
@@ -1196,6 +1197,23 @@ app.put("/api/portfolio/:index", (req, res) => {
 
 // All Stocks - NSE equity stocks only (real Indian companies)
 let allStocksListCache = null;
+
+// ATH cache for allstocks — 24h TTL, fetched lazily per symbol
+const allStocksAthCache = {};
+const ALLSTOCKS_ATH_TTL = 24 * 60 * 60 * 1000;
+async function getAllStockATH(yahooSymbol, axiosInst, httpsAgent) {
+  const cached = allStocksAthCache[yahooSymbol];
+  if (cached && Date.now() - cached.time < ALLSTOCKS_ATH_TTL) return cached.value;
+  try {
+    const r = await axiosInst.get(`https://query1.finance.yahoo.com/v8/finance/chart/${yahooSymbol}?interval=1mo&range=max`, {
+      timeout: 10000, httpsAgent: httpsAgent, headers: { 'User-Agent': 'Mozilla/5.0' }
+    });
+    const highs = (r.data?.chart?.result?.[0]?.indicators?.quote?.[0]?.high || []).filter(h => h != null);
+    const ath = highs.length ? parseFloat(Math.max(...highs).toFixed(2)) : null;
+    allStocksAthCache[yahooSymbol] = { value: ath, time: Date.now() };
+    return ath;
+  } catch { return null; }
+}
 app.get("/api/allstocks/list", (req, res) => {
   if (!allStocksListCache) {
     const master = getSymbolMaster();
@@ -1217,13 +1235,11 @@ app.post("/api/allstocks/prices", async (req, res) => {
     const agent = new https.Agent({ rejectUnauthorized: false });
     const results = await Promise.all(stocks.map(async ({ symbol, yahooSymbol }) => {
       try {
-        const [r, rMax] = await Promise.all([
+        const [r, allTimeHigh] = await Promise.all([
           axios.get(`https://query1.finance.yahoo.com/v8/finance/chart/${yahooSymbol}?interval=1d&range=2d`, {
             timeout: 8000, httpsAgent: agent, headers: { 'User-Agent': 'Mozilla/5.0' }
           }),
-          axios.get(`https://query1.finance.yahoo.com/v8/finance/chart/${yahooSymbol}?interval=1mo&range=max`, {
-            timeout: 10000, httpsAgent: agent, headers: { 'User-Agent': 'Mozilla/5.0' }
-          })
+          getAllStockATH(yahooSymbol, axios, agent)
         ]);
         const result = r.data?.chart?.result?.[0];
         if (!result) return { symbol, companyName: symbol, price: null, pChange: null, allTimeHigh: null, downFromHigh: null };
@@ -1233,8 +1249,6 @@ app.post("/api/allstocks/prices", async (req, res) => {
         const prevClose = parseFloat((meta.chartPreviousClose || closes[closes.length - 2] || 0).toFixed(2));
         const pChange = prevClose ? parseFloat(((price - prevClose) / prevClose * 100).toFixed(2)) : null;
         const companyName = meta.longName || meta.shortName || symbol;
-        const maxHighs = (rMax.data?.chart?.result?.[0]?.indicators?.quote?.[0]?.high || []).filter(h => h != null);
-        const allTimeHigh = maxHighs.length ? parseFloat(Math.max(...maxHighs).toFixed(2)) : null;
         const downFromHigh = (allTimeHigh && price) ? parseFloat(((price - allTimeHigh) / allTimeHigh * 100).toFixed(2)) : null;
         return { symbol, companyName, price, pChange, allTimeHigh, downFromHigh };
       } catch { return { symbol, companyName: symbol, price: null, pChange: null, allTimeHigh: null, downFromHigh: null }; }

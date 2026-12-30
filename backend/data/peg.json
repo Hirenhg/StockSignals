@@ -665,18 +665,214 @@
     "epsGrowth": 5
   },
   {
+    "name": "BAJAJHFL",
+    "category": "NiftyNext50",
+    "manualPE": 18.5,
+    "manualDivYield": 0,
+    "epsGrowth": 22.5
+  },
+  {
+    "name": "BANKBARODA",
+    "category": "NiftyNext50",
+    "manualPE": 6.8,
+    "manualDivYield": 2.5,
+    "epsGrowth": 12
+  },
+  {
+    "name": "CANBK",
+    "category": "NiftyNext50",
+    "manualPE": 6.2,
+    "manualDivYield": 2.8,
+    "epsGrowth": 10
+  },
+  {
+    "name": "CHOLAFIN",
+    "category": "NiftyNext50",
+    "manualPE": 28.4,
+    "manualDivYield": 0.18,
+    "epsGrowth": 25
+  },
+  {
+    "name": "DMART",
+    "category": "NiftyNext50",
+    "manualPE": 93.5,
+    "manualDivYield": 0,
+    "epsGrowth": 18
+  },
+  {
+    "name": "GODREJCP",
+    "category": "NiftyNext50",
+    "manualPE": 52.3,
+    "manualDivYield": 0.72,
+    "epsGrowth": 14
+  },
+  {
+    "name": "HAVELLS",
+    "category": "NiftyNext50",
+    "manualPE": 68.2,
+    "manualDivYield": 0.55,
+    "epsGrowth": 16
+  },
+  {
+    "name": "ICICIPRULI",
+    "category": "NiftyNext50",
+    "manualPE": 85.4,
+    "manualDivYield": 0.42,
+    "epsGrowth": 15
+  },
+  {
+    "name": "ICICIGI",
+    "category": "NiftyNext50",
+    "manualPE": 38.6,
+    "manualDivYield": 0.38,
+    "epsGrowth": 18
+  },
+  {
+    "name": "INDUSTOWER",
+    "category": "NiftyNext50",
+    "manualPE": 22.1,
+    "manualDivYield": 3.2,
+    "epsGrowth": 20
+  },
+  {
+    "name": "IRFC",
+    "category": "NiftyNext50",
+    "manualPE": 28.3,
+    "manualDivYield": 1.1,
+    "epsGrowth": 15
+  },
+  {
+    "name": "JIOFIN",
+    "category": "NiftyNext50",
+    "manualPE": 35.2,
+    "manualDivYield": 0,
+    "epsGrowth": 30
+  },
+  {
+    "name": "LODHA",
+    "category": "NiftyNext50",
+    "manualPE": 32.5,
+    "manualDivYield": 0.5,
+    "epsGrowth": 25
+  },
+  {
+    "name": "LUPIN",
+    "category": "NiftyNext50",
+    "manualPE": 28.7,
+    "manualDivYield": 0.72,
+    "epsGrowth": 18
+  },
+  {
+    "name": "MCDOWELL-N",
+    "category": "NiftyNext50",
+    "manualPE": 24.8,
+    "manualDivYield": 0.85,
+    "epsGrowth": 12
+  },
+  {
+    "name": "NHPC",
+    "category": "NiftyNext50",
+    "manualPE": 22.4,
+    "manualDivYield": 2.1,
+    "epsGrowth": 10
+  },
+  {
+    "name": "NYKAA",
+    "category": "NiftyNext50",
+    "manualPE": 185.3,
+    "manualDivYield": 0,
+    "epsGrowth": 45
+  },
+  {
+    "name": "OFSS",
+    "category": "NiftyNext50",
+    "manualPE": 32.1,
+    "manualDivYield": 2.8,
+    "epsGrowth": 12
+  },
+  {
+    "name": "PIDILITIND",
+    "category": "NiftyNext50",
+    "manualPE": 72.4,
+    "manualDivYield": 0.62,
+    "epsGrowth": 14
+  },
+  {
+    "name": "PNB",
+    "category": "NiftyNext50",
+    "manualPE": 8.5,
+    "manualDivYield": 1.8,
+    "epsGrowth": 15
+  },
+  {
+    "name": "RECLTD",
+    "category": "NiftyNext50",
+    "manualPE": 9.8,
+    "manualDivYield": 3.5,
+    "epsGrowth": 18
+  },
+  {
+    "name": "SAIL",
+    "category": "NiftyNext50",
+    "manualPE": 14.2,
+    "manualDivYield": 2.1,
+    "epsGrowth": 8
+  },
+  {
+    "name": "SIEMENS",
+    "category": "NiftyNext50",
+    "manualPE": 68.5,
+    "manualDivYield": 0.28,
+    "epsGrowth": 20
+  },
+  {
+    "name": "SRF",
+    "category": "NiftyNext50",
+    "manualPE": 42.3,
+    "manualDivYield": 0.35,
+    "epsGrowth": 18
+  },
+  {
+    "name": "TVSMOTOR",
+    "category": "NiftyNext50",
+    "manualPE": 42.8,
+    "manualDivYield": 0.45,
+    "epsGrowth": 22
+  },
+  {
+    "name": "UNIONBANK",
+    "category": "NiftyNext50",
+    "manualPE": 6.5,
+    "manualDivYield": 2.4,
+    "epsGrowth": 12
+  },
+  {
+    "name": "VBL",
+    "category": "NiftyNext50",
+    "manualPE": 52.6,
+    "manualDivYield": 0.22,
+    "epsGrowth": 20
+  },
+  {
+    "name": "ZOMATO",
+    "category": "NiftyNext50",
+    "manualPE": 285.4,
+    "manualDivYield": 0,
+    "epsGrowth": 80
+  },
+  {
+    "name": "ZYDUSLIFE",
+    "category": "NiftyNext50",
+    "manualPE": 24.6,
+    "manualDivYield": 0.55,
+    "epsGrowth": 18
+  },
+  {
     "name": "MUTHOOTMF",
     "category": "PEG",
     "manualDivYield": 0,
     "manualPE": 25,
     "epsGrowth": 113.24
-  },
-  {
-    "name": "DIACABS",
-    "category": "PEG",
-    "manualDivYield": 0,
-    "manualPE": 72,
-    "epsGrowth": 239
   }
  
 ]
