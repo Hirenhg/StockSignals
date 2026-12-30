@@ -34,6 +34,25 @@ function AllStocks({ darkMode }) {
       .finally(() => setLoadingList(false))
   }, [])
 
+  // When a P&L filter is active, pre-fetch prices for all held stocks that are missing
+  useEffect(() => {
+    const pf = PCT_OPTIONS[pctFilter]
+    if (pf.min == null && pf.max == null) return
+    const heldSymbols = Object.keys(holdings)
+    if (!heldSymbols.length || !allList.length) return
+    const missing = allList.filter(r => heldSymbols.includes(r.symbol) && !prices[r.symbol])
+    if (!missing.length) return
+    setLoadingPrices(true)
+    API.post('/api/allstocks/prices', { stocks: missing })
+      .then(r => setPrices(prev => {
+        const next = { ...prev }
+        r.data.forEach(d => { next[d.symbol] = d })
+        return next
+      }))
+      .catch(() => {})
+      .finally(() => setLoadingPrices(false))
+  }, [pctFilter, holdings, allList]) // eslint-disable-line
+
   const pf = PCT_OPTIONS[pctFilter]
   const filtered = allList.filter(r => {
     if (search && !r.symbol.toLowerCase().includes(search.toLowerCase()) && !(prices[r.symbol]?.companyName || '').toLowerCase().includes(search.toLowerCase())) return false
@@ -67,7 +86,7 @@ function AllStocks({ darkMode }) {
       }))
       .catch(() => {})
       .finally(() => setLoadingPrices(false))
-  }, [page, search]) // eslint-disable-line
+  }, [page, search, pctFilter]) // eslint-disable-line
 
   const saveHolding = (symbol) => {
     const e = editing[symbol]
@@ -82,7 +101,7 @@ function AllStocks({ darkMode }) {
 
   const startEdit = (symbol) => {
     const h = holdings[symbol] || {}
-    setEditing(prev => ({ ...prev, [symbol]: { buy: h.buy || '', qty: h.qty || '' } }))
+    setEditing(prev => ({ ...prev, [symbol]: { buy: h.buy || '', qty: h.qty || 1 } }))
   }
 
   const handleSort = (key) => {
@@ -243,7 +262,7 @@ function AllStocks({ darkMode }) {
                             {h ? `₹${h.buy}` : <span>+ Add</span>}
                           </td>
                           <td className="text-end" style={{ cursor: 'pointer', color: h ? text : textMuted }} onClick={() => startEdit(row.symbol)}>
-                            {h ? h.qty : '0'}
+                            {h ? h.qty : '1'}
                           </td>
                           <td className="text-end">{holding != null ? `₹${fmt(holding)}` : '0'}</td>
                           <td className="text-end fw-bold">{portfolioToday != null ? `₹${fmt(portfolioToday)}` : '0'}</td>
@@ -307,7 +326,7 @@ function AllStocks({ darkMode }) {
                         </div>
                         <div className="col-4">
                           <div style={{ fontSize: '14px', color: textMuted, textTransform: 'uppercase' }}>Qty</div>
-                          <div>{h ? h.qty : '0'}</div>
+                          <div>{h ? h.qty : '1'}</div>
                         </div>
                         <div className="col-4">
                           <div style={{ fontSize: '14px', color: textMuted, textTransform: 'uppercase' }}>Holding</div>
