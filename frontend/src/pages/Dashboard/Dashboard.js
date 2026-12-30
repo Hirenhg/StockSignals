@@ -9,7 +9,6 @@ import { useTheme } from '../../context/ThemeContext'
 
 function Dashboard({ assetTab: assetTabProp, setAssetTab: setAssetTabProp }) {
   const { t } = useLanguage()
-  const { darkMode } = useTheme()
   const [signals, setSignals] = useState([])
   const [sortConfig, setSortConfig] = useState({ key: null, direction: 'asc' })
   const [searchTerm, setSearchTerm] = useState('')
@@ -604,7 +603,6 @@ function WatchlistAnalysis({ watchlist, wlLoading, wlSort, setWlSort, statusFilt
   const text = darkMode ? '#e0e0e0' : '#212529'
   const textMuted = darkMode ? '#8a8a9a' : '#6c757d'
   const sectionBg = darkMode ? '#16162a' : '#f8f9fa'
-  const divider = darkMode ? '#2e2e4a' : '#f0f0f0'
   const selectStyle = { width: 'auto', fontSize: '14px', ...(darkMode ? { background: '#1e1e2f', color: '#e0e0e0', borderColor: '#2e2e4a' } : {}) }
 
   const statusColor = (s) => ({ 'Strong Buy': '#198754', 'Momentum Buy': '#20c997', 'Buy on Dip': '#0d6efd', 'Strong Support': '#6f42c1', 'Hold': '#f9a825', 'Weak': '#dc3545' }[s] || textMuted)
